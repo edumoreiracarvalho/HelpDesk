@@ -1,0 +1,21 @@
+# Configurações locais e credenciais
+/config/conexao.php
+.env
+.env.*
+
+# Arquivos enviados pelos usuários
+/uploads/
+/anexos/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store

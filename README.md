@@ -38,6 +38,43 @@ Os filtros disponíveis auxiliam na consulta e análise dos dados, facilitando o
 - Bootstrap 5
 - Git e GitHub
 
+## Como executar o projeto
+
+### Requisitos
+
+- XAMPP (Apache + MariaDB/MySQL + PHP)
+- Testado com PHP 8.2.12, MariaDB 10.4.32 e Apache 2.4.58
+
+### Passo a passo
+
+1. Clone o repositório dentro da pasta `htdocs` do XAMPP:
+
+   ```bash
+   cd C:\xampp\htdocs
+   git clone https://github.com/edumoreiracarvalho/HelpDesk.git
+   ```
+
+2. Inicie o **Apache** e o **MySQL** no painel do XAMPP.
+
+3. Abra o phpMyAdmin (`http://localhost/phpmyadmin`) e crie um banco chamado `empresa_alfa_chamados`.
+
+4. Com esse banco selecionado, importe, nesta ordem:
+   1. `database/estrutura.sql` (cria as tabelas)
+   2. `database/dados_iniciais.sql` (perfis, setores e usuários de teste)
+
+5. Copie `config/conexao.example.php` para `config/conexao.php` e ajuste os dados de acesso ao banco. No XAMPP padrão, o usuário é `root` e a senha fica vazia.
+
+6. Acesse `http://localhost/HelpDesk/login.php`.
+
+### Usuários de teste
+
+| Perfil | E-mail | Senha |
+|---|---|---|
+| Equipe de TI | ti.teste@example.com | Teste@123 |
+| Funcionário | funcionario.teste@example.com | Teste@123 |
+
+> Usuários fictícios, apenas para demonstração. Em qualquer uso real, altere ou remova estas contas.
+
 ## Estrutura do projeto
 
 ```text

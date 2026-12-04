@@ -129,13 +129,13 @@ Desenvolvedor com interesse em Análise de Sistemas, Desenvolvimento Web e Dados
 ### Confirmação de resolução
 ![Confirmação de resolução](assets/screenshots/05-confirmar-resolucao.png)
 
-### Relatórios por setor
+### Relatórios 
 ![Relatórios por setor](assets/screenshots/06-relatorios.png)
 
-### Relatórios por categoria — Parte 1
+### Relatório por setor — Parte 1
 ![Relatórios por categoria - Parte 1](assets/screenshots/07-relatorios-categoria.png)
 
-### Relatórios por categoria — Parte 2
+### Relatório por setor — Parte 2
 ![Relatórios por categoria - Parte 2](assets/screenshots/08-relatorios-categoria.png)
 
 

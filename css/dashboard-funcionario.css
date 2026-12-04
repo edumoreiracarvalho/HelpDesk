@@ -150,6 +150,14 @@ main.container {
     color: #287342;
 }
 
+.card-confirmacao {
+    border-top-color: #7655a6;
+}
+
+.card-confirmacao h2 {
+    color: #7655a6;
+}
+
 .card-lista {
     background: #ffffff;
     border: 1px solid #dce3eb;

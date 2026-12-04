@@ -180,7 +180,7 @@ foreach ($chamados as $chamado) {
 
     <div class="row g-3 mb-4">
 
-        <div class="col-md-6 col-lg-3">
+        <div class="col-md-6 col-xl">
 
             <div class="card-funcionario">
 
@@ -204,7 +204,7 @@ foreach ($chamados as $chamado) {
 
         </div>
 
-        <div class="col-md-6 col-lg-3">
+        <div class="col-md-6 col-xl">
 
             <div class="card-funcionario card-aberto">
 
@@ -228,7 +228,7 @@ foreach ($chamados as $chamado) {
 
         </div>
 
-        <div class="col-md-6 col-lg-3">
+        <div class="col-md-6 col-xl">
 
             <div class="card-funcionario card-andamento">
 
@@ -251,8 +251,27 @@ foreach ($chamados as $chamado) {
             </div>
 
         </div>
+        
+<div class="col-md-6 col-xl">
 
-        <div class="col-md-6 col-lg-3">
+    <div class="card-funcionario card-confirmacao">
+
+        <div class="card-body">
+
+            <p class="titulo-card">
+                Esperando confirmação
+            </p>
+
+            <h2>
+                <?= $esperandoConfirmacao ?>
+            </h2>
+
+        </div>
+
+    </div>
+
+</div>
+        <div class="col-md-6 col-xl">
 
             <div class="card-funcionario card-finalizado">
 

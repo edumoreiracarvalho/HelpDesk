@@ -80,10 +80,13 @@ Os filtros disponíveis auxiliam na consulta e análise dos dados, facilitando o
 ```text
 HelpDesk/
 ├── assets/
+│   ├── img/
+│   └── screenshots/
 ├── chamados/
 ├── config/
 ├── css/
 ├── dashboard/
+├── database/
 ├── js/
 ├── relatorios/
 ├── usuarios/

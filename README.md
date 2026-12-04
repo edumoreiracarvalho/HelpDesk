@@ -112,6 +112,33 @@ Desenvolvedor com interesse em Análise de Sistemas, Desenvolvimento Web e Dados
 
 [GitHub](https://github.com/edumoreiracarvalho)
 
+## Demonstração do sistema
+
+### Tela de login
+![Login](assets/screenshots/01-login.png)
+
+### Painel do funcionário
+![Painel do funcionário](assets/screenshots/02-painel-funcionario.png)
+
+### Painel da equipe de TI
+![Painel da TI](assets/screenshots/03-painel-ti.png)
+
+### Conversa e histórico do chamado
+![Conversa do chamado](assets/screenshots/04-chamado-conversa.png)
+
+### Confirmação de resolução
+![Confirmação de resolução](assets/screenshots/05-confirmar-resolucao.png)
+
+### Relatórios por setor
+![Relatórios por setor](assets/screenshots/06-relatorios.png)
+
+### Relatórios por categoria — Parte 1
+![Relatórios por categoria - Parte 1](assets/screenshots/07-relatorios-categoria.png)
+
+### Relatórios por categoria — Parte 2
+![Relatórios por categoria - Parte 2](assets/screenshots/08-relatorios-categoria.png)
+
+
 ---
 
 Projeto desenvolvido para fins de estudo e portfólio profissional.

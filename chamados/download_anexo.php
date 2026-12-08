@@ -192,7 +192,7 @@ header(
 );
 
 header(
-    'X-Content-Type-Options: nosniff
+    'X-Content-Type-Options: nosniff'
 );
 
 readfile($caminhoFisico);

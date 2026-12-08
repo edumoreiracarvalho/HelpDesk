@@ -76,10 +76,10 @@ function iconeArquivo(extensao) {
     return '📎';
 }
 
-function urlAnexoJS(caminho) {
+function urlAnexoJS(anexoId) {
 
-    return '../' +
-        String(caminho || '').replace(/^\/+/, '');
+    return 'download_anexo.php?id=' +
+        encodeURIComponent(Number(anexoId) || 0);
 }
 
 function renderizarAnexo(anexo) {
@@ -88,7 +88,7 @@ function renderizarAnexo(anexo) {
         String(anexo.extensao || '').toLowerCase();
 
     const url =
-        urlAnexoJS(anexo.caminho);
+                urlAnexoJS(anexo.id);
 
     if (anexo.eh_imagem) {
 

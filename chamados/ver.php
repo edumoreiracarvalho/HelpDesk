@@ -105,9 +105,9 @@ function iconeArquivo(string $extensao): string
     return '📎';
 }
 
-function urlAnexo(string $caminho): string
+function urlAnexo(int $anexoId): string
 {
-    return '../' . ltrim($caminho, '/');
+    return 'download_anexo.php?id=' . $anexoId;
 }
 
 function validarArquivoUpload(array $arquivo): ?string
@@ -2393,9 +2393,7 @@ if (
 
                                         <a
                                             href="<?= htmlspecialchars(
-                                                urlAnexo(
-                                                    $anexo['caminho']
-                                                )
+                                                urlAnexo((int) $anexo['id'])
                                             ) ?>"
                                             target="_blank"
                                             rel="noopener noreferrer"
@@ -2403,9 +2401,7 @@ if (
 
                                             <img
                                                 src="<?= htmlspecialchars(
-                                                    urlAnexo(
-                                                        $anexo['caminho']
-                                                    )
+                                                    urlAnexo((int) $anexo['id'])
                                                 ) ?>"
                                                 alt="<?= htmlspecialchars(
                                                     $anexo['nome_original']
@@ -2419,9 +2415,7 @@ if (
 
                                         <a
                                             href="<?= htmlspecialchars(
-                                                urlAnexo(
-                                                    $anexo['caminho']
-                                                )
+                                                urlAnexo((int) $anexo['id'])
                                             ) ?>"
                                             target="_blank"
                                             rel="noopener noreferrer"
@@ -2521,9 +2515,7 @@ if (
 
                                         <a
                                             href="<?= htmlspecialchars(
-                                                urlAnexo(
-                                                    $anexo['caminho']
-                                                )
+                                                urlAnexo((int) $anexo['id'])
                                             ) ?>"
                                             target="_blank"
                                             rel="noopener noreferrer"
@@ -2531,9 +2523,7 @@ if (
 
                                             <img
                                                 src="<?= htmlspecialchars(
-                                                    urlAnexo(
-                                                        $anexo['caminho']
-                                                    )
+                                                    urlAnexo((int) $anexo['id'])
                                                 ) ?>"
                                                 alt="<?= htmlspecialchars(
                                                     $anexo['nome_original']
@@ -2547,9 +2537,7 @@ if (
 
                                         <a
                                             href="<?= htmlspecialchars(
-                                                urlAnexo(
-                                                    $anexo['caminho']
-                                                )
+                                                urlAnexo((int) $anexo['id'])
                                             ) ?>"
                                             target="_blank"
                                             rel="noopener noreferrer"
